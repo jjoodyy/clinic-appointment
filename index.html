@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>نظام مواعيد العيادة</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>🏥 نظام مواعيد العيادة</h1>
+
+        <p>إدارة مواعيد المراجعين</p>
+<div class="appointment-count">
+    عدد المواعيد: <span id="appointmentCount">0</span>
+</div>
+        <form id="appointmentForm">
+
+            <input type="text" id="name" placeholder="اسم المراجع">
+
+            <input type="text" id="phone" placeholder="رقم الجوال">
+
+            <select id="visit">
+                <option value="">نوع الزيارة</option>
+                <option value="كشف">كشف</option>
+                <option value="متابعة">متابعة</option>
+                <option value="استشارة">استشارة</option>
+            </select>
+
+            <input type="date" id="date">
+
+            <input type="time" id="time">
+
+            <button type="submit">إضافة الموعد</button>
+
+        </form>
+
+        <input
+            type="text"
+            id="search"
+            placeholder="🔍 البحث عن مراجع"
+        >
+
+        <table>
+
+            <thead>
+                <tr>
+                    <th>اسم المراجع</th>
+                    <th>رقم الجوال</th>
+                    <th>نوع الزيارة</th>
+                    <th>التاريخ</th>
+                    <th>الوقت</th>
+                    <th>الحالة</th>
+                    <th>إجراء</th>
+                </tr>
+            </thead>
+
+            <tbody id="appointments"></tbody>
+
+        </table>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
